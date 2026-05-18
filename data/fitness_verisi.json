@@ -1,0 +1,816 @@
+{
+  "sporcu_id_sayaci": 59,
+  "antrenman_id_sayaci": 71,
+  "sporcular": [
+    {
+      "sporcu_id": 1,
+      "ad": "Ahsen Öztürk",
+      "kilo": 50.0,
+      "boy": 158.0,
+      "kayitlar": [
+        {
+          "tarih": "2026-04-19",
+          "kalori": 150.0,
+          "antrenman_tur": "Pilates",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-04",
+          "kalori": 100.0,
+          "antrenman_tur": "Yürüyüş",
+          "antrenman_sure": 25.0
+        },
+        {
+          "tarih": "2026-05-04",
+          "kalori": 150.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 20.0
+        },
+        {
+          "tarih": "2026-05-06",
+          "kalori": 180.0,
+          "antrenman_tur": "Yürüyüş",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-08",
+          "kalori": 350.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 50.0
+        },
+        {
+          "tarih": "2026-05-10",
+          "kalori": 300.0,
+          "antrenman_tur": "Koşu",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-11",
+          "kalori": 400.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-13",
+          "kalori": 300.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 25.0
+        },
+        {
+          "tarih": "2026-05-16",
+          "kalori": 200.0,
+          "antrenman_tur": "Pilates",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-18",
+          "kalori": 420.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-19",
+          "kalori": 350.0,
+          "antrenman_tur": "Bisiklet",
+          "antrenman_sure": 40.0
+        },
+        {
+          "tarih": "2026-05-23",
+          "kalori": 350.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-25",
+          "kalori": 400.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-27",
+          "kalori": 450.0,
+          "antrenman_tur": "Koşu",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-30",
+          "kalori": 200.0,
+          "antrenman_tur": "Pilates",
+          "antrenman_sure": 45.0
+        }
+      ]
+    },
+    {
+      "sporcu_id": 2,
+      "ad": "Nazlı Can",
+      "kilo": 55.0,
+      "boy": 175.0,
+      "kayitlar": [
+        {
+          "tarih": "2026-04-20",
+          "kalori": 100.0,
+          "antrenman_tur": "Yoga",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-04-20",
+          "kalori": 100.0,
+          "antrenman_tur": "Yoga",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-05",
+          "kalori": 320.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-07",
+          "kalori": 280.0,
+          "antrenman_tur": "Koşu",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-09",
+          "kalori": 220.0,
+          "antrenman_tur": "Pilates",
+          "antrenman_sure": 50.0
+        },
+        {
+          "tarih": "2026-05-12",
+          "kalori": 300.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 25.0
+        },
+        {
+          "tarih": "2026-05-14",
+          "kalori": 350.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 50.0
+        },
+        {
+          "tarih": "2026-05-17",
+          "kalori": 240.0,
+          "antrenman_tur": "Yürüyüş",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-19",
+          "kalori": 350.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 50.0
+        },
+        {
+          "tarih": "2026-05-21",
+          "kalori": 340.0,
+          "antrenman_tur": "Bisiklet",
+          "antrenman_sure": 40.0
+        },
+        {
+          "tarih": "2026-05-23",
+          "kalori": 200.0,
+          "antrenman_tur": "Yoga",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-26",
+          "kalori": 350.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-28",
+          "kalori": 380.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 50.0
+        },
+        {
+          "tarih": "2026-05-31",
+          "kalori": 400.0,
+          "antrenman_tur": "Yüzme",
+          "antrenman_sure": 40.0
+        }
+      ]
+    },
+    {
+      "sporcu_id": 3,
+      "ad": "İlhan Yeşiltaş",
+      "kilo": 90.5,
+      "boy": 185.0,
+      "kayitlar": [
+        {
+          "tarih": "2026-04-20",
+          "kalori": 180.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-04",
+          "kalori": 400.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-06",
+          "kalori": 350.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-08",
+          "kalori": 400.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-09",
+          "kalori": 450.0,
+          "antrenman_tur": "Koşu",
+          "antrenman_sure": 40.0
+        },
+        {
+          "tarih": "2026-05-11",
+          "kalori": 480.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 70.0
+        },
+        {
+          "tarih": "2026-05-12",
+          "kalori": 500.0,
+          "antrenman_tur": "Yüzme",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-14",
+          "kalori": 480.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 70.0
+        },
+        {
+          "tarih": "2026-05-16",
+          "kalori": 380.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-18",
+          "kalori": 450.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-20",
+          "kalori": 420.0,
+          "antrenman_tur": "Bisiklet",
+          "antrenman_sure": 50.0
+        },
+        {
+          "tarih": "2026-05-22",
+          "kalori": 450.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-24",
+          "kalori": 420.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 35.0
+        },
+        {
+          "tarih": "2026-05-25",
+          "kalori": 550.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 75.0
+        },
+        {
+          "tarih": "2026-05-26",
+          "kalori": 550.0,
+          "antrenman_tur": "Koşu",
+          "antrenman_sure": 50.0
+        },
+        {
+          "tarih": "2026-05-28",
+          "kalori": 550.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 75.0
+        },
+        {
+          "tarih": "2026-05-30",
+          "kalori": 250.0,
+          "antrenman_tur": "Yürüyüş",
+          "antrenman_sure": 60.0
+        }
+      ]
+    },
+    {
+      "sporcu_id": 4,
+      "ad": "Kaan Zeren",
+      "kilo": 87.7,
+      "boy": 177.0,
+      "kayitlar": [
+        {
+          "tarih": "2026-04-27",
+          "kalori": 700.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-04",
+          "kalori": 380.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 55.0
+        },
+        {
+          "tarih": "2026-05-04",
+          "kalori": 110.0,
+          "antrenman_tur": "Yürüyüş",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-06",
+          "kalori": 350.0,
+          "antrenman_tur": "Bisiklet",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-08",
+          "kalori": 380.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 55.0
+        },
+        {
+          "tarih": "2026-05-08",
+          "kalori": 380.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-11",
+          "kalori": 420.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-12",
+          "kalori": 400.0,
+          "antrenman_tur": "Koşu",
+          "antrenman_sure": 40.0
+        },
+        {
+          "tarih": "2026-05-14",
+          "kalori": 450.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-17",
+          "kalori": 350.0,
+          "antrenman_tur": "Bisiklet",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-18",
+          "kalori": 380.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-20",
+          "kalori": 450.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-22",
+          "kalori": 480.0,
+          "antrenman_tur": "Yüzme",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-24",
+          "kalori": 450.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-25",
+          "kalori": 500.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 65.0
+        },
+        {
+          "tarih": "2026-05-26",
+          "kalori": 420.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 35.0
+        },
+        {
+          "tarih": "2026-05-28",
+          "kalori": 520.0,
+          "antrenman_tur": "Koşu",
+          "antrenman_sure": 50.0
+        },
+        {
+          "tarih": "2026-05-30",
+          "kalori": 200.0,
+          "antrenman_tur": "Pilates",
+          "antrenman_sure": 45.0
+        }
+      ]
+    },
+    {
+      "sporcu_id": 5,
+      "ad": "Ahmet Yılmaz",
+      "kilo": 79.8,
+      "boy": 182.0,
+      "kayitlar": [
+        {
+          "tarih": "2026-05-04",
+          "kalori": 150.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 30.0
+        },
+        {
+          "tarih": "2026-05-05",
+          "kalori": 200.0,
+          "antrenman_tur": "HIIT",
+          "antrenman_sure": 60.0
+        },
+        {
+          "tarih": "2026-05-08",
+          "kalori": 150.0,
+          "antrenman_tur": "Yürüyüş",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-09",
+          "kalori": 200.0,
+          "antrenman_tur": "Koşu",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-12",
+          "kalori": 200.0,
+          "antrenman_tur": "Ağırlık",
+          "antrenman_sure": 45.0
+        },
+        {
+          "tarih": "2026-05-13",
+          "kalori": 200.0,
+          "antrenman_tur": "Bisiklet",
+          "antrenman_sure": 40.0
+        }
+      ]
+    },
+    {
+      "sporcu_id": 6,
+      "ad": "Elif Demir",
+      "kilo": 54.0,
+      "boy": 165.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 7,
+      "ad": "Caner Öz",
+      "kilo": 85.1,
+      "boy": 178.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 8,
+      "ad": "Merve Aydın",
+      "kilo": 69.9,
+      "boy": 160.5,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 9,
+      "ad": "Burak Kaya",
+      "kilo": 92.0,
+      "boy": 188.7,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 10,
+      "ad": "Selin Yıldız",
+      "kilo": 58.8,
+      "boy": 170.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 11,
+      "ad": "Mert Arslan",
+      "kilo": 74.0,
+      "boy": 175.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 12,
+      "ad": "Zeynep Çelik",
+      "kilo": 85.8,
+      "boy": 162.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 13,
+      "ad": "Onur Koç",
+      "kilo": 80.0,
+      "boy": 180.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 14,
+      "ad": "Gamze Bulut",
+      "kilo": 56.0,
+      "boy": 168.7,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 15,
+      "ad": "Serkan Kurt",
+      "kilo": 88.4,
+      "boy": 185.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 16,
+      "ad": "Ayşe Aksoy",
+      "kilo": 48.0,
+      "boy": 158.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 17,
+      "ad": "Deniz Şahin",
+      "kilo": 68.5,
+      "boy": 172.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 18,
+      "ad": "Berk Özkan",
+      "kilo": 95.0,
+      "boy": 190.6,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 19,
+      "ad": "İrem Doğan",
+      "kilo": 53.8,
+      "boy": 164.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 20,
+      "ad": "Emre Güler",
+      "kilo": 82.0,
+      "boy": 177.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 21,
+      "ad": "Pelin Avcı",
+      "kilo": 55.0,
+      "boy": 176.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 22,
+      "ad": "Tolga Yiğit",
+      "kilo": 79.9,
+      "boy": 183.5,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 23,
+      "ad": "Sinem Naz Yaman",
+      "kilo": 77.0,
+      "boy": 159.3,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 24,
+      "ad": "Okan Tekin",
+      "kilo": 79.0,
+      "boy": 175.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 25,
+      "ad": "Büşra Kılıç",
+      "kilo": 60.3,
+      "boy": 171.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 26,
+      "ad": "Hakan Erdem",
+      "kilo": 84.7,
+      "boy": 184.7,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 27,
+      "ad": "Ezgi Uzun",
+      "kilo": 48.6,
+      "boy": 163.5,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 28,
+      "ad": "Yiğit Can Polat",
+      "kilo": 77.7,
+      "boy": 187.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 29,
+      "ad": "Melis Günay",
+      "kilo": 57.0,
+      "boy": 166.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 30,
+      "ad": "Furkan Efe Çetinkaya",
+      "kilo": 82.4,
+      "boy": 189.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 31,
+      "ad": "Tuğba Sönmez",
+      "kilo": 54.0,
+      "boy": 161.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 32,
+      "ad": "Murat Yıldırım",
+      "kilo": 99.9,
+      "boy": 189.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 33,
+      "ad": "Hande Özdemir",
+      "kilo": 59.0,
+      "boy": 169.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 34,
+      "ad": "Cenk Can Akın",
+      "kilo": 73.0,
+      "boy": 174.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 35,
+      "ad": "Gizem Şen",
+      "kilo": 55.0,
+      "boy": 165.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 36,
+      "ad": "Kerem Balcı",
+      "kilo": 83.0,
+      "boy": 182.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 37,
+      "ad": "Damla Yüksel",
+      "kilo": 84.0,
+      "boy": 167.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 38,
+      "ad": "Umut Can",
+      "kilo": 87.0,
+      "boy": 186.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 39,
+      "ad": "Selen Toprak",
+      "kilo": 62.0,
+      "boy": 172.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 40,
+      "ad": "Arda Güneş",
+      "kilo": 79.0,
+      "boy": 178.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 41,
+      "ad": "Sercan Derya",
+      "kilo": 82.0,
+      "boy": 180.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 42,
+      "ad": "Aslıhan Gülçiçek",
+      "kilo": 68.0,
+      "boy": 168.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 43,
+      "ad": "Batuhan Mert",
+      "kilo": 75.0,
+      "boy": 167.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 44,
+      "ad": "Ece Varol",
+      "kilo": 45.0,
+      "boy": 155.5,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 45,
+      "ad": "Gökhan Işık",
+      "kilo": 94.0,
+      "boy": 189.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 46,
+      "ad": "Simge Sağın",
+      "kilo": 56.0,
+      "boy": 167.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 47,
+      "ad": "Taylan Öz",
+      "kilo": 70.0,
+      "boy": 177.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 48,
+      "ad": "Kübra Ateş",
+      "kilo": 58.0,
+      "boy": 167.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 49,
+      "ad": "Erkan Baş",
+      "kilo": 85.0,
+      "boy": 181.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 51,
+      "ad": "Volkan Dağ",
+      "kilo": 80.0,
+      "boy": 177.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 52,
+      "ad": "Eşref Tek",
+      "kilo": 81.4,
+      "boy": 186.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 53,
+      "ad": "Haydar Ali Aslan",
+      "kilo": 78.0,
+      "boy": 181.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 56,
+      "ad": "Esra Demir",
+      "kilo": 58.0,
+      "boy": 160.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 57,
+      "ad": "Eser Çelik",
+      "kilo": 75.0,
+      "boy": 190.0,
+      "kayitlar": []
+    },
+    {
+      "sporcu_id": 58,
+      "ad": "Emine Balık",
+      "kilo": 53.0,
+      "boy": 166.0,
+      "kayitlar": []
+    }
+  ]
+}
